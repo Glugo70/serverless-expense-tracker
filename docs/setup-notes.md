@@ -19,3 +19,4 @@
 ## ReportGenerator Lambda
 - Env: TABLE_NAME=Expenses, BUCKET_NAME=expense-reports-glugo70, timeout 1 min
 - Saves reports/{userId}/{weekly|monthly}/{period}.json + .csv to S3
+- GET/POST /reports -> ReportGenerator
