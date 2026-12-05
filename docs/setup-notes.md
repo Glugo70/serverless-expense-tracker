@@ -15,3 +15,7 @@
 - POST /expenses -> ExpensesApi (Lambda proxy)
 - GET /expenses, GET/PUT/DELETE /expenses/{expenseId}, GET /summary -> ExpensesApi
 - GET /expenses, GET/PUT/DELETE /expenses/{expenseId}, GET /summary -> ExpensesApi
+
+## ReportGenerator Lambda
+- Env: TABLE_NAME=Expenses, BUCKET_NAME=expense-reports-glugo70, timeout 1 min
+- Saves reports/{userId}/{weekly|monthly}/{period}.json + .csv to S3
