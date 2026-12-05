@@ -8,3 +8,8 @@
 
 ## S3
 - Bucket: expense-reports-glugo70 (private, block all public access)
+
+## API Gateway
+- REST API: ExpenseTrackerApi, stage dev
+- URL: https://ny05xn59ve.execute-api.us-east-1.amazonaws.com/dev
+- POST /expenses -> ExpensesApi (Lambda proxy)
