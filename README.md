@@ -1,6 +1,6 @@
 # Serverless Expense Tracker
 
-**IT 461 Final Project - Giovanni Lugo**
+
 
 A serverless backend for logging purchases and getting spending reports by category. There is no website: you use it through a REST API with curl or Postman. Every request includes an `X-User-Id` header that says which user it belongs to.
 
@@ -105,4 +105,4 @@ docs/cloudwatch-logs.png                 CloudWatch screenshot
 - AWS: DynamoDB global secondary indexes: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html
 - AWS: Lambda with scheduled EventBridge rules: https://docs.aws.amazon.com/lambda/latest/dg/with-eventbridge-scheduler.html
 - AWS: S3 presigned URLs: https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html
-- **AI tools:** Claude (Anthropic) was used as a step-by-step guide for building the project in the AWS Console and helped write the Lambda code and this README.
+
