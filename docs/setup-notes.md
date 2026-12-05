@@ -14,3 +14,4 @@
 - URL: https://ny05xn59ve.execute-api.us-east-1.amazonaws.com/dev
 - POST /expenses -> ExpensesApi (Lambda proxy)
 - GET /expenses, GET/PUT/DELETE /expenses/{expenseId}, GET /summary -> ExpensesApi
+- GET /expenses, GET/PUT/DELETE /expenses/{expenseId}, GET /summary -> ExpensesApi
