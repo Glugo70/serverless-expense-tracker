@@ -20,3 +20,7 @@
 - Env: TABLE_NAME=Expenses, BUCKET_NAME=expense-reports-glugo70, timeout 1 min
 - Saves reports/{userId}/{weekly|monthly}/{period}.json + .csv to S3
 - GET/POST /reports -> ReportGenerator
+
+## EventBridge
+- weekly-expense-report: cron(0 6 ? * MON *) -> ReportGenerator
+- monthly-expense-report: cron(0 6 1 * ? *) -> ReportGenerator

@@ -184,4 +184,12 @@ def api_request(event):
 def lambda_handler(event, context):
     if "httpMethod" in event:          # came from API Gateway
         return api_request(event)
-    return scheduled_run(event.get("reportType", "monthly"))   # came from EventBridge
+
+    # came from an EventBridge schedule: use reportType if given,
+    # otherwise tell weekly/monthly apart by the rule's name
+    report_type = event.get("reportType")
+    if not report_type:
+        rule_arns = " ".join(event.get("resources", []))
+        report_type = "weekly" if "weekly" in rule_arns else "monthly"
+    print(f"Scheduled run: {report_type}")
+    return scheduled_run(report_type)
